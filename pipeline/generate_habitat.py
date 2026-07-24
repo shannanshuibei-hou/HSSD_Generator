@@ -51,7 +51,7 @@ def make_simulator(cfg, source: Path):
     sim_cfg = habitat_sim.SimulatorConfiguration()
     sim_cfg.scene_dataset_config_file = str(source / cfg["dataset_config"])
     sim_cfg.scene_id = str(source / "scenes" / f'{cfg["scene_id"]}.scene_instance.json')
-    sim_cfg.gpu_device_id = -1
+    sim_cfg.gpu_device_id = int(cfg.get("gpu_device_id", 0))
     sim_cfg.enable_physics = True
     agent_cfg = habitat_sim.agent.AgentConfiguration()
     agent_cfg.height = cfg["candidate_positions"]["navmesh_agent_height_m"]

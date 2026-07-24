@@ -7,6 +7,12 @@
   "output_root_wsl": "/mnt/d/path/to/output/HSSD_MVP",
   "dataset_config": "hssd-hab.scene_dataset_config.json",
   "scene_id": "102344115",
+  "gpu_device_id": 0,
+  "preparation": {
+    "candidates_per_object": 40,
+    "minimum_extent_m": 0.2,
+    "minimum_surface_area_m2": 0.02
+  },
   "output_version": "dataset_v4",
   "camera": {
     "width": 640,

@@ -4,10 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hssd-generator"
-version = "0.1.0"
-description = "Export fixed 16-view HSSD samples for sparse spatial reasoning."
+version = "0.2.0"
+description = "Generate fixed 16-view HSSD samples for sparse spatial reasoning."
 requires-python = ">=3.9"
-dependencies = ["numpy>=1.24", "Pillow>=9.0"]
+dependencies = [
+  "imageio>=2.31",
+  "matplotlib>=3.7",
+  "numpy>=1.24",
+  "Pillow>=9.0",
+  "scipy>=1.10",
+  "trimesh>=4.0",
+]
 
 [project.optional-dependencies]
 torch = ["torch>=2.0"]
