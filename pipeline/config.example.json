@@ -1,0 +1,89 @@
+{
+  "schema_version": "0.2.0",
+  "seed": 20260721,
+  "hssd_root_windows": "D:/path/to/HSSD",
+  "hssd_root_wsl": "/mnt/d/path/to/HSSD",
+  "output_root_windows": "D:/path/to/output/HSSD_MVP",
+  "output_root_wsl": "/mnt/d/path/to/output/HSSD_MVP",
+  "dataset_config": "hssd-hab.scene_dataset_config.json",
+  "scene_id": "102344115",
+  "output_version": "dataset_v4",
+  "camera": {
+    "width": 640,
+    "height": 480,
+    "hfov_degrees": 90.0,
+    "height_m": 1.5,
+    "height_range_m": [1.2, 1.8],
+    "max_handheld_offset_m": 0.4,
+    "near_m": 0.05,
+    "far_m": 20.0,
+    "yaw_step_degrees": 30.0,
+    "pitch_candidates_degrees": [-20.0, 0.0, 20.0],
+    "max_pitch_degrees": 30.0,
+    "roll_degrees": 0.0
+  },
+  "objects": {
+    "minimum_longest_extent_m": 0.2,
+    "minimum_surface_area_m2": 0.02,
+    "minimum_points_per_object": 1,
+    "maximum_points_per_object": 3,
+    "target_points_per_object": 2,
+    "small_object_diagonal_m": 0.35,
+    "large_object_diagonal_m": 1.2,
+    "minimum_point_spacing_fraction_of_diagonal": 0.1,
+    "minimum_point_spacing_floor_m": 0.04,
+    "minimum_point_spacing_ceiling_m": 0.15,
+    "minimum_represented_objects": 10,
+    "maximum_represented_objects": 20,
+    "maximum_objects_per_category": 3,
+    "maximum_category_point_fraction": 0.2,
+    "excluded_categories": [
+      "wall", "floor", "ceiling", "door", "doorway", "window",
+      "decoration", "unknown"
+    ]
+  },
+  "candidate_positions": {
+    "global_spacing_m": 0.5,
+    "local_spacing_m": 0.25,
+    "maximum_positions": 96,
+    "maximum_render_candidates": 160,
+    "navmesh_agent_height_m": 1.8,
+    "navmesh_agent_radius_m": 0.2,
+    "include_static_objects": true,
+    "navmesh_revision": 2,
+    "maximum_snap_error_m": 0.02
+  },
+  "visibility": {
+    "minimum_distance_m": 0.5,
+    "maximum_distance_m": 5.0,
+    "maximum_normal_view_angle_degrees": 75.0,
+    "border_margin_pixels": 8,
+    "depth_absolute_tolerance_m": 0.05,
+    "depth_relative_tolerance": 0.02,
+    "pixel_neighborhood_radius": 1,
+    "minimum_observations": 3,
+    "minimum_baseline_m": 0.5,
+    "minimum_ray_angle_degrees": 15.0
+  },
+  "keypoints": {
+    "budgets": [20, 30, 40, 50, 60, 80],
+    "reference_count": 50,
+    "candidate_points_per_object": 40
+  },
+  "trajectory": {
+    "minimum_keyframes": 16,
+    "preferred_minimum_keyframes": 20,
+    "keyframe_efficiency_warning_above": 30,
+    "maximum_keyframes_search": 40,
+    "max_position_step_m": 0.2,
+    "max_rotation_step_degrees": 10.0,
+    "optical_collision_probe_radius_m": 0.05
+  },
+  "sparse_inputs": {
+    "sizes": [16],
+    "sequence_count": 5,
+    "minimum_shared_points": 5,
+    "minimum_shared_objects": 2,
+    "minimum_shared_fraction": 0.2
+  }
+}
